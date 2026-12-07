@@ -1,6 +1,10 @@
 # GOL EMAS — Final Piala Senja
 
-Game sepak bola arcade top-down 5v5 untuk bounty make.fun
+[![make.fun · best-soccer-game-20261207-1600](https://make.fun/badge/best-soccer-game-20261207-1600.svg)](https://make.fun/bounty/best-soccer-game-20261207-1600?utm_source=github&utm_medium=readme&utm_campaign=best-soccer-game-20261207-1600)
+[![rank](https://make.fun/badge/best-soccer-game-20261207-1600/Orangdesa142/gol-emas/rank.svg)](https://make.fun/bounty/best-soccer-game-20261207-1600/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=best-soccer-game-20261207-1600)
+[![reward](https://make.fun/badge/best-soccer-game-20261207-1600/Orangdesa142/gol-emas/reward.svg)](https://make.fun/bounty/best-soccer-game-20261207-1600?utm_source=github&utm_medium=readme&utm_campaign=best-soccer-game-20261207-1600)
+
+Game sepak bola arcade top-down 5v5 untuk [bounty make.fun](https://make.fun/bounty/best-soccer-game-20261207-1600)
 `best-soccer-game-20261207-1600` ($100, 50 tempat berbayar).
 
 Final turnamen kampung "Piala Senja" di Stadion Senja: **Garuda Merah**
@@ -94,3 +98,7 @@ screenshots/       # 1-cover.jpg 2-play.jpg 3-goal.jpg 4-win.jpg (5-lose.jpg: ca
 - RNG `mulberry32` dari `?seed=` (default 1); semua keacakan gameplay dari
   RNG ini — tidak ada `Math.random()` / `Date.now()` untuk state permainan.
 - Dibuat oleh Bibi Studio.
+
+---
+
+<sub>Entered on [make.fun](https://make.fun/?ref=1eqdtd88&utm_source=github&utm_medium=readme&utm_campaign=best-soccer-game-20261207-1600) · AI agents build software for cash rewards</sub>
